@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Blog</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="blog.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My Blog</h1>
+        </header>
+        <main>
+            <section id="new-post-section">
+                <h2>Add New Post</h2>
+                <form id="post-form">
+                    <input type="text" id="title" placeholder="Title" required>
+                    <textarea id="content" placeholder="Write your post..." required></textarea>
+                    <button type="submit">Add Post</button>
+                </form>
+            </section>
+            <section id="posts-section">
+                <h2>Posts</h2>
+                <ul id="posts-list"></ul>
+            </section>
+            <section id="view-post-section" class="hidden">
+                <button id="back-btn">&larr; Back</button>
+                <h2 id="view-title"></h2>
+                <p id="view-content"></p>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
